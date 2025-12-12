@@ -1,0 +1,14 @@
+// domain: global
+struct S{
+	int n;	// size=4, idx=0
+	char text[16];	// size=16, idx=1
+	};	// size=20
+struct S a;	// size=20, mem=0x55a9614a3130
+struct S v[10];	// size=200, mem=0x55a9614a32d0
+int f(char text[] /*size=8, idx=0*/, int i /*size=4, idx=1*/, char ch /*size=1, idx=2*/){
+	}
+int h(int x /*size=4, idx=0*/, int y /*size=4, idx=1*/){
+	int m;	// size=4, idx=0
+	int z;	// size=4, idx=1
+	}
+
